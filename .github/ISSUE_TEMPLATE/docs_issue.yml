@@ -1,0 +1,26 @@
+name: 📖 文档问题 / Docs issue
+description: 文档错别字、概念不清、示例错误、链接失效
+labels: ["docs"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 文档页面 / 锚点
+      description: 完整 URL 或文档标题
+      placeholder: "https://.../docs/quickstart 中的「2. 登录账号」"
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: 问题描述
+      description: 哪里不清楚、错在哪、应该怎样会更好
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议的改法（可选）
+      render: markdown
