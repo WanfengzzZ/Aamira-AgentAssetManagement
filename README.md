@@ -46,7 +46,7 @@ npm install -g aam-cli@beta
 |---|---|---|
 | 换设备 | 换新电脑、出差用备用机，`~/.claude` 配置又要从零搭一遍 | `aam restore` · 30 秒在新设备拉回全部资产 |
 | 换 IDE | 想从 Cursor 切到 Claude Code，但所有 rules 要重写 | `aam migrate cursor claude` · 一键迁移 |
-| 记忆分散 | Memory 散落在三家 IDE，Claude 不知道你跟 Cursor 说过什么 | 云端统一 Memory · 跨 IDE 共享上下文 |
+| 记忆分散 | Memory 散落在多个 IDE 和 Agent 里，Claude 不知道你跟 Cursor 说过什么 | 云端统一 Memory · 跨平台共享上下文 |
 
 ## 核心特性 · Core features
 
