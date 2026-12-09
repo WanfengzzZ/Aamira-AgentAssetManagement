@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+build/
+.next/
+.astro/
+.svelte-kit/
+
+# Coverage / cache
+coverage/
+.turbo/
+.cache/
+.eslintcache
+.parcel-cache/
+
+# Env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+*.swp
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Tests
+.nyc_output/
+
+# CloudBase
+.cloudbase/
+cloudbaserc.local.json
+
+# pnpm lockfile is committed; npm/yarn lockfiles ignored
+package-lock.json
+yarn.lock

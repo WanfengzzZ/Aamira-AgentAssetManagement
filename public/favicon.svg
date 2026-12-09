@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AAM logo · 等距投影立方体（彩色版 favicon / 主 logo）
+  - 主色: 深森林绿 oklch(45% 0.13 150) ≈ #2d8055
+  - 顶面亮 / 左面中 / 右面暗 营造立体感
+  - 顶面右上角白色小点 = 激活态 / 数据节点
+  - 视图:32×32 → favicon 缩放清晰
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="AAM">
+  <!-- 顶面 (最亮) -->
+  <path d="M16 4 L27 10 L16 16 L5 10 Z" fill="#3aaa6f"/>
+  <!-- 左面 (中等) -->
+  <path d="M5 10 L16 16 L16 28 L5 22 Z" fill="#26794d"/>
+  <!-- 右面 (最暗) -->
+  <path d="M27 10 L16 16 L16 28 L27 22 Z" fill="#1d5c3a"/>
+  <!-- 顶面边缘高光 -->
+  <path d="M16 4 L27 10 L16 16 L5 10 Z" fill="none" stroke="#5fc890" stroke-width="0.6" stroke-linejoin="round" opacity="0.5"/>
+  <!-- 数据节点小白点 (顶面右上) -->
+  <circle cx="22" cy="9" r="1.1" fill="#ffffff" opacity="0.9"/>
+</svg>
