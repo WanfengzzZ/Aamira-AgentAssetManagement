@@ -8,9 +8,9 @@
 > AI 原生 · Agent 友好 · 开放协议
 > AI-native · Agent-friendly · Open protocol
 
-Aamira 是为 Agent 时代构建的 AI 资产管理平台。一条命令备份、迁移、同步你的 Memory · MCP · Agent · Skill，跨 Claude · CodeBuddy · Cursor · WorkBuddy · Codex · 豆包工作等 10 个平台全打通。
+Aamira 是为 Agent 时代构建的 AI 资产管理平台。一条命令备份、迁移、同步你的 Memory · MCP · Agent · Skill，覆盖 29 个主流 Agent 平台全打通。
 
-*Aamira is the asset layer purpose-built for the agent era. Backup, migrate, sync your Memory · MCP · Agent · Skill across Claude · CodeBuddy · Cursor · WorkBuddy · Codex · Doubao Work and 10 platforms in one command.*
+*Aamira is the asset layer purpose-built for the agent era. Backup, migrate, sync your Memory · MCP · Agent · Skill across 29 leading agent platforms in one command.*
 
 `CLI 优先 · 隐私设计 · 商业级可靠性` · `CLI-first · Privacy by design · Production-ready`
 
@@ -73,7 +73,7 @@ Agent 时代真正重要的不是模型，是这些越用越值钱的配置。
 | 步骤 | 说明 |
 |---|---|
 | **1 · 备份 / Backup** | `aam backup --ide <platform>` 扫描指定平台（`all` 扫全部），自动入库去重。 |
-| **2 · 迁移 / Migrate** | `aam migrate <from> <to>` 跨 IDE 自动转换格式，支持 Claude / Cursor / CodeBuddy / WorkBuddy / Codex / 豆包工作。 |
+| **2 · 迁移 / Migrate** | `aam migrate <from> <to>` 跨 IDE 自动转换格式，支持 29 个平台（Claude / Cursor / CodeBuddy / WorkBuddy / Codex / 豆包 / Trae / Qoder / Gemini 等）。 |
 | **3 · 同步 / Sync** | `aam restore --ide <platform>` 在新机器、新平台上一行命令拉回所有 Agent 资产，立即可用。 |
 
 ## 不只是给人类用 —— 为 Agent 而设计 · Designed for agents
@@ -89,7 +89,7 @@ Agent 时代真正重要的不是模型，是这些越用越值钱的配置。
 - **Streaming 友好** — 大资产分块上传 + COS 预签名 URL，Agent 跑长任务无内存压力
 - **开放协议** — JSON Schema + OpenAPI 全开放，任何 Agent 框架可对接
 - **完整可观测** — 每次 API 调用自动记录 trace，Agent 出错可直接回看完整执行链路
-- **跨 IDE 互译** — 同一 Memory / Skill 在 Claude / Cursor / CodeBuddy / Codex / WorkBuddy 之间自动转换格式
+- **跨 IDE 互译** — 同一 Memory / Skill 在 29 个平台之间自动转换格式
 
 ## 用户故事 · User stories
 
