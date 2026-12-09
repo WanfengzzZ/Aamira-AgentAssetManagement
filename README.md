@@ -15,7 +15,7 @@ Aamira 的**公开官网源码**。只包含营销与文档展示内容，**不�
 | `/docs/:slug` | 中英双语文档（本地 Markdown，构建期内嵌） |
 | `/terms` `/privacy` | 服务条款 / 隐私政策 |
 
-官网的 CTA 统一引导用户去 GitHub 安装开源 CLI（`npm install -g aam-cli`）。完整应用（控制台 / Insights / 设置）在私有仓库 `aam` 中。
+官网的 CTA 统一引导用户通过 npm 安装 CLI（`npm install -g aam-cli`）。完整应用（控制台 / Insights / 设置）在私有仓库 `aam` 中。
 
 ## 技术栈
 
@@ -27,7 +27,7 @@ Aamira 的**公开官网源码**。只包含营销与文档展示内容，**不�
 ## 与其它仓库的关系
 
 - `aam`（私有）：完整应用 monorepo — cli / server / web
-- `aam-cli`（公开）：开源 CLI，npm 发行源
+- `aam-cli`（私有）：CLI 源码私有，npm 发行二进制
 - `aam-feedback`（公开）：Bug / 需求反馈 Issue 仓库
 
 本仓库从 `aam` 的 `web/` 抽取展示层而来，独立维护。共享的设计 Token（`src/styles/tokens.css`）与文案字典需手动同步。
