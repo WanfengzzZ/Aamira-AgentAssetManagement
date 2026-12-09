@@ -56,10 +56,10 @@ npm install -g aam-cli@beta
 Agent 时代真正重要的不是模型，是这些越用越值钱的配置。
 *In the agent era, the configs are the moat — not the models.*
 
-- **100% 你的资产 / Yours** — 私有存储 · 一键导出 · 永不用于训练任何 AI 模型。版权与导出权完全归你。
+- **100% 你的资产 / Yours** — 私有存储 · 随时取回 · 永不用于训练任何 AI 模型。版权与数据的所有权完全归你。
 - **默认安全 / Secure by default** — JWT + HTTPS + COS 私读私写。所有资产按 user_id 强隔离，零信任设计。
 - **增量同步 / Incremental sync** — 基于内容 Hash 的幂等去重 + 差量上传。10000 条资产平均同步耗时 < 2 秒。
-- **AI Agents 协作 / AI agents collaborate** — 内建 MCP server，Claude / Cursor 直接调用，无需浏览器自动化。
+- **AI Agents 协作 / AI agents collaborate** — MCP server 即将推出。当前 Claude / Cursor 可通过 CLI 命令调用，无需浏览器自动化。
 - **团队协作 / Team collaboration** — 即将推出 org 资产模板共享，新同事一条命令拉取团队全部规范。
 
 ## 工作流 · Workflow
@@ -82,7 +82,7 @@ Agent 时代真正重要的不是模型，是这些越用越值钱的配置。
 
 *Other SaaS treat Web as the main surface and CLI as an afterthought. Aamira is the opposite: CLI / API / MCP are the core delivery; Web is just a viewport. Your agents can call every Aamira capability without any browser automation.*
 
-- **MCP Server 内建** — `aam-cli` 自带 MCP server，Claude / Cursor 配一行就能让 AI 直接管理你的资产
+- **MCP Server 即将推出** — `aam-cli` 计划内置 MCP server，Agent 届时可一行配置直接管理资产。M1 季度上线。
 - **Deterministic JSON API** — 所有响应严格 JSON Schema，字段顺序、错误码稳定，Agent 无需 retry
 - **结构化错误** — 错误码可枚举，Agent 直接 switch 处理，不用解析自然语言
 - **Hash 幂等** — 同 hash 自动跳过，Agent 可放心重试，不怕脏数据
@@ -114,16 +114,16 @@ Agent 时代真正重要的不是模型，是这些越用越值钱的配置。
 Git 管代码，Aamira 管 AI 资产 —— Memory / MCP / Agent / Skill。它们是结构化的、需要 IDE 间互译的、必须支持 hash 幂等去重的。Git 不擅长这些。
 
 **数据存在哪？我能信任吗？ / Where does my data live?**
-后端基于腾讯 CloudBase，数据按 user_id / org_id 强隔离。你随时 `aam export` 一行命令导出所有原始 JSON，无 vendor lock-in。
+后端基于腾讯 CloudBase，数据按 user_id / org_id 强隔离。所有资产都是原始 JSON，随时能用 `aam restore` 落地到本地，无 vendor lock-in。
 
 **这是开源项目吗？ / Is this open source?**
-Aamira 是商业产品。CLI 二进制免费试用、永久免费的个人版；服务端代码不开源，由专业团队持续运营保障 SLA。企业自托管授权将在团队协作能力发布后开放。
+Aamira 是商业产品。CLI 二进制免费试用、永久免费的个人版；服务端代码不开源，由独立维护者持续运营。企业自托管授权将在团队协作能力发布后开放。
 
 **Agent 怎么调用 Aamira？ / How do agents call Aamira?**
 通过 CLI 调用：`aam backup` 备份当前 IDE 资产，`aam sync` 跨设备同步，`aam restore` 从云端恢复。Agent（Claude / Cursor）可以把这些命令作为工具直接调用，无需浏览器自动化。
 
 **收费吗？ / Pricing?**
-个人版完全免费，不限设备数 / 不限资产数。团队协作版本（按席位计费）将在团队协作能力上线后推出。
+个人版完全免费，含 3 台设备 / 1000 个资产。团队协作版本（按席位计费）将在团队协作能力上线后推出。
 
 ## 把你的 AI 资产装进保险箱
 
